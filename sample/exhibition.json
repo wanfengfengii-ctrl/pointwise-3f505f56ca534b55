@@ -1,0 +1,14 @@
+{
+  "profiles": [
+    {"profile_id": "compact", "width": 2, "max_lines": 2},
+    {"profile_id": "study", "width": 2, "max_lines": 4}
+  ],
+  "signs": [
+    {"sign_id": "A", "screen_id": "hall", "name": "入口与楼层"},
+    {"sign_id": "B", "screen_id": "hall", "name": "邻厅指引"}
+  ],
+  "drafts": [
+    {"sign_id": "A", "profile_id": "compact", "body": ["东门", "二层"], "source_id": "guide-A", "source_note": "巡展厅入口导览原单"},
+    {"sign_id": "B", "profile_id": "compact", "body": ["北门", "大厅"], "source_id": "guide-B", "source_note": "巡展厅邻厅导览原单"}
+  ]
+}
